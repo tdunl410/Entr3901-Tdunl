@@ -90,8 +90,8 @@ if uploaded_file and keywords:
         resume_text += pdf_reader.getPage(page).extractText()
 
     # Fetch jobs based on keywords
-    app_id = "your_app_id"   # Replace with your Adzuna app_id
-    app_key = "your_app_key" # Replace with your Adzuna app_key
+    app_id = "06bc8b76"   # Replace with your Adzuna app_id
+    app_key = "eb8252cb3edd6924d9c2689c25bc22d3" # Replace with your Adzuna app_key
     jobs = fetch_ai_jobs(app_id, app_key, keywords=keywords)
 
     if jobs:
